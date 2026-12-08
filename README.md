@@ -194,7 +194,7 @@ fifo-rtl-calculator/
 
 ## Author
 
-**Pranav Jani**, B.Tech Electronics & Communication Engineering, CHARUSAT. Developed as the EC 486 Minor Project.
+**Pranav Jani**, B.Tech Electronics & Communication Engineering, CHARUSAT.
 
 [GitHub](https://github.com/janipranav38) · [LinkedIn](https://www.linkedin.com/in/janipranav38)
 
